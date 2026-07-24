@@ -1,0 +1,11 @@
+{
+  "version": "6.0.2",
+  "name": "Release Candidate Reliability and QA Consolidation",
+  "databaseVersion": 9,
+  "userDataVersion": 3,
+  "storageKey": "acbf-companion-m3",
+  "released": "2026-07-24",
+  "buildId": "animus-v6.0.2-20260724",
+  "releaseChannel": "production",
+  "integrityManifestVersion": 1
+}

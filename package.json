@@ -1,0 +1,12 @@
+{
+  "name": "animus-companion-qa",
+  "private": true,
+  "version": "6.0.2-qa.1",
+  "scripts": {
+    "test": "playwright test",
+    "validate": "python tools/validate_release.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.55.0"
+  }
+}
